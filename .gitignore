@@ -1,0 +1,34 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Arduino IDE / CLI / PlatformIO build outputs
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.a
+
+# Large model weights, archives, and temporary scratch outputs
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.zip
+*.tar
+*.tar.gz
+*.7z
+tmp/
+temp/
+__pycache__/
+*.pyc

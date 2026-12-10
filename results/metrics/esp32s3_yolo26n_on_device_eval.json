@@ -1,0 +1,4027 @@
+{
+    "model_name": "YOLO26n-AgroPest12-192-INT8-Mixed",
+    "hardware": "ESP32-S3-WROOM-1 (N16R8)",
+    "esp32_target": "http://192.168.0.12:80",
+    "subset_manifest": "e:\\Programming\\CSE406_Project\\data\\test_stratified_48\\subset_manifest.json",
+    "subset_total_images": 48,
+    "subset_total_gt_boxes": 70,
+    "completed_images": 48,
+    "status": "completed",
+    "generated_at_utc": "2026-12-04T07:52:42.162337+00:00",
+    "preprocessing": {
+        "input_resolution": [
+            192,
+            192,
+            3
+        ],
+        "letterbox_pad_value": 114,
+        "dtype": "float32",
+        "payload_bytes": 442368
+    },
+    "metrics": {
+        "completed_images": 48,
+        "overall": {
+            "precision": 0.8246,
+            "recall": 0.6714,
+            "f1_score": 0.7402,
+            "tp": 47,
+            "fp": 10,
+            "fn": 23,
+            "total_gt_boxes": 70,
+            "total_predictions": 57,
+            "conf_thresh": 0.3,
+            "nms_iou_thresh": 0.55,
+            "eval_iou_thresh": 0.5
+        },
+        "per_class": [
+            {
+                "class_id": 0,
+                "class_name": "Ants",
+                "tp": 8,
+                "fp": 0,
+                "fn": 0,
+                "gt_boxes": 8,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            {
+                "class_id": 1,
+                "class_name": "Bees",
+                "tp": 4,
+                "fp": 0,
+                "fn": 0,
+                "gt_boxes": 4,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            {
+                "class_id": 2,
+                "class_name": "Beetles",
+                "tp": 4,
+                "fp": 3,
+                "fn": 1,
+                "gt_boxes": 5,
+                "precision": 0.5714,
+                "recall": 0.8,
+                "f1_score": 0.6667
+            },
+            {
+                "class_id": 3,
+                "class_name": "Caterpillars",
+                "tp": 3,
+                "fp": 3,
+                "fn": 4,
+                "gt_boxes": 7,
+                "precision": 0.5,
+                "recall": 0.4286,
+                "f1_score": 0.4615
+            },
+            {
+                "class_id": 4,
+                "class_name": "Earthworms",
+                "tp": 1,
+                "fp": 2,
+                "fn": 5,
+                "gt_boxes": 6,
+                "precision": 0.3333,
+                "recall": 0.1667,
+                "f1_score": 0.2222
+            },
+            {
+                "class_id": 5,
+                "class_name": "Earwigs",
+                "tp": 3,
+                "fp": 1,
+                "fn": 11,
+                "gt_boxes": 14,
+                "precision": 0.75,
+                "recall": 0.2143,
+                "f1_score": 0.3333
+            },
+            {
+                "class_id": 6,
+                "class_name": "Grasshoppers",
+                "tp": 4,
+                "fp": 1,
+                "fn": 0,
+                "gt_boxes": 4,
+                "precision": 0.8,
+                "recall": 1.0,
+                "f1_score": 0.8889
+            },
+            {
+                "class_id": 7,
+                "class_name": "Moths",
+                "tp": 4,
+                "fp": 0,
+                "fn": 0,
+                "gt_boxes": 4,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            {
+                "class_id": 8,
+                "class_name": "Slugs",
+                "tp": 3,
+                "fp": 0,
+                "fn": 1,
+                "gt_boxes": 4,
+                "precision": 1.0,
+                "recall": 0.75,
+                "f1_score": 0.8571
+            },
+            {
+                "class_id": 9,
+                "class_name": "Snails",
+                "tp": 6,
+                "fp": 0,
+                "fn": 0,
+                "gt_boxes": 6,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            {
+                "class_id": 10,
+                "class_name": "Wasps",
+                "tp": 4,
+                "fp": 0,
+                "fn": 0,
+                "gt_boxes": 4,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            {
+                "class_id": 11,
+                "class_name": "Weevils",
+                "tp": 3,
+                "fp": 0,
+                "fn": 1,
+                "gt_boxes": 4,
+                "precision": 1.0,
+                "recall": 0.75,
+                "f1_score": 0.8571
+            }
+        ],
+        "latency": {
+            "count": 48,
+            "mean_ms": 87371.16,
+            "std_ms": 16.6,
+            "min_ms": 87324.04,
+            "p50_ms": 87373.01,
+            "p95_ms": 87396.54,
+            "max_ms": 87399.62,
+            "total_inference_ms": 4193815.64,
+            "total_inference_s": 4193.82,
+            "effective_fps": 0.01145,
+            "mean_roundtrip_ms": 88481.69,
+            "mean_preprocess_ms": 8.96
+        },
+        "memory": {
+            "free_psram_bytes": {
+                "min": 4816872,
+                "mean": 4816872,
+                "max": 4816872
+            },
+            "free_sram_bytes": {
+                "min": 230632,
+                "mean": 230762,
+                "max": 230932
+            },
+            "arena_used_bytes": {
+                "min": 667960,
+                "mean": 667960,
+                "max": 667960
+            },
+            "model_bytes": 2776816
+        }
+    },
+    "per_image_results": [
+        {
+            "index": 0,
+            "image": "images/ants-122-_jpg.rf.4819e9d7a1531a8b3a430c66b0c4c4bf.jpg",
+            "label": "labels/ants-122-_jpg.rf.4819e9d7a1531a8b3a430c66b0c4c4bf.txt",
+            "primary_class": "Ants",
+            "classes": [
+                "Ants"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.170313,
+                        0.090625,
+                        0.84375,
+                        0.840625
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.558594,
+                    "box_xyxy_norm": [
+                        0.0,
+                        0.0,
+                        0.959844,
+                        0.924531
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.558594,
+                    "box_xyxy_px": [
+                        0.0,
+                        0.0,
+                        184.29,
+                        177.51
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 0,
+            "top_class_name": "Ants",
+            "top_confidence": 0.558594,
+            "latency_ms": 87379.91,
+            "preprocess_ms": 12.34,
+            "roundtrip_ms": 89261.17,
+            "free_psram": 4816872,
+            "free_sram": 230632,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 1,
+            "timestamp": "2026-12-04T06:43:19.791373+00:00"
+        },
+        {
+            "index": 1,
+            "image": "images/ants-170-_jpg.rf.e8039d89a7213b388d59fb9da549a50a.jpg",
+            "label": "labels/ants-170-_jpg.rf.e8039d89a7213b388d59fb9da549a50a.txt",
+            "primary_class": "Ants",
+            "classes": [
+                "Ants"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.056641,
+                        0.185937,
+                        0.844922,
+                        0.88125
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.769531,
+                    "box_xyxy_norm": [
+                        0.058906,
+                        0.082448,
+                        0.85974,
+                        0.812656
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.769531,
+                    "box_xyxy_px": [
+                        11.31,
+                        15.83,
+                        165.07,
+                        156.03
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 0,
+            "top_class_name": "Ants",
+            "top_confidence": 0.769531,
+            "latency_ms": 87361.91,
+            "preprocess_ms": 2.85,
+            "roundtrip_ms": 88693.4,
+            "free_psram": 4816872,
+            "free_sram": 230924,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 2,
+            "timestamp": "2026-12-04T06:44:48.554392+00:00"
+        },
+        {
+            "index": 2,
+            "image": "images/ants-389-_jpg.rf.6c2ea9859d0f6fefed619522229257a7.jpg",
+            "label": "labels/ants-389-_jpg.rf.6c2ea9859d0f6fefed619522229257a7.txt",
+            "primary_class": "Ants",
+            "classes": [
+                "Ants"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.211719,
+                        0.048047,
+                        0.463281,
+                        0.487891
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.006641,
+                        0.263672,
+                        0.316797,
+                        0.666016
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.044922,
+                        0.527344,
+                        0.380078,
+                        0.975781
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.492969,
+                        0.45,
+                        0.822656,
+                        0.784375
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.518359,
+                        0.192578,
+                        0.845703,
+                        0.469922
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.726562,
+                    "box_xyxy_norm": [
+                        0.005885,
+                        0.276771,
+                        0.300312,
+                        0.688958
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.206094,
+                        0.064792,
+                        0.476979,
+                        0.476979
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.017656,
+                        0.60651,
+                        0.38276,
+                        0.995208
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.621094,
+                    "box_xyxy_norm": [
+                        0.512292,
+                        0.170781,
+                        0.830312,
+                        0.48875
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.558594,
+                    "box_xyxy_norm": [
+                        0.459323,
+                        0.429896,
+                        0.812656,
+                        0.794948
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.726562,
+                    "box_xyxy_px": [
+                        1.13,
+                        53.14,
+                        57.66,
+                        132.28
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        39.57,
+                        12.44,
+                        91.58,
+                        91.58
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        3.39,
+                        116.45,
+                        73.49,
+                        191.08
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.621094,
+                    "box_xyxy_px": [
+                        98.36,
+                        32.79,
+                        159.42,
+                        93.84
+                    ]
+                },
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.558594,
+                    "box_xyxy_px": [
+                        88.19,
+                        82.54,
+                        156.03,
+                        152.63
+                    ]
+                }
+            ],
+            "num_detections": 5,
+            "top_class_id": 0,
+            "top_class_name": "Ants",
+            "top_confidence": 0.726562,
+            "latency_ms": 87362.27,
+            "preprocess_ms": 2.52,
+            "roundtrip_ms": 88202.34,
+            "free_psram": 4816872,
+            "free_sram": 230932,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 3,
+            "timestamp": "2026-12-04T06:46:16.839566+00:00"
+        },
+        {
+            "index": 3,
+            "image": "images/ants-53-_jpg.rf.9ace2b180bd1835de62505c5a3a9b18b.jpg",
+            "label": "labels/ants-53-_jpg.rf.9ace2b180bd1835de62505c5a3a9b18b.txt",
+            "primary_class": "Ants",
+            "classes": [
+                "Ants"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "box_xyxy_norm": [
+                        0.236328,
+                        0.249609,
+                        0.719922,
+                        0.756641
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.621094,
+                    "box_xyxy_norm": [
+                        0.164896,
+                        0.188438,
+                        0.824427,
+                        0.824427
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 0,
+                    "class_name": "Ants",
+                    "confidence": 0.621094,
+                    "box_xyxy_px": [
+                        31.66,
+                        36.18,
+                        158.29,
+                        158.29
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 0,
+            "top_class_name": "Ants",
+            "top_confidence": 0.621094,
+            "latency_ms": 87381.24,
+            "preprocess_ms": 2.52,
+            "roundtrip_ms": 88447.35,
+            "free_psram": 4816872,
+            "free_sram": 230848,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 4,
+            "timestamp": "2026-12-04T06:47:45.360937+00:00"
+        },
+        {
+            "index": 4,
+            "image": "images/bees-176-_jpg.rf.361df4f8a059008ef90977bff46b3de5.jpg",
+            "label": "labels/bees-176-_jpg.rf.361df4f8a059008ef90977bff46b3de5.txt",
+            "primary_class": "Bees",
+            "classes": [
+                "Bees"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "box_xyxy_norm": [
+                        0.110156,
+                        0.0625,
+                        0.777344,
+                        0.767188
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.847656,
+                    "box_xyxy_norm": [
+                        0.058906,
+                        0.023542,
+                        0.836198,
+                        0.87151
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.847656,
+                    "box_xyxy_px": [
+                        11.31,
+                        4.52,
+                        160.55,
+                        167.33
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 1,
+            "top_class_name": "Bees",
+            "top_confidence": 0.847656,
+            "latency_ms": 87355.1,
+            "preprocess_ms": 3.12,
+            "roundtrip_ms": 88499.59,
+            "free_psram": 4816872,
+            "free_sram": 230848,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 5,
+            "timestamp": "2026-12-04T06:49:13.931069+00:00"
+        },
+        {
+            "index": 5,
+            "image": "images/bees-234-_jpg.rf.380d39ffd0f4e18f586e6ef8445be09f.jpg",
+            "label": "labels/bees-234-_jpg.rf.380d39ffd0f4e18f586e6ef8445be09f.txt",
+            "primary_class": "Bees",
+            "classes": [
+                "Bees"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "box_xyxy_norm": [
+                        0.282813,
+                        0.20625,
+                        0.860938,
+                        0.620313
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.378906,
+                    "box_xyxy_norm": [
+                        0.323854,
+                        0.194323,
+                        0.853854,
+                        0.677188
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.378906,
+                    "box_xyxy_px": [
+                        62.18,
+                        37.31,
+                        163.94,
+                        130.02
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 1,
+            "top_class_name": "Bees",
+            "top_confidence": 0.378906,
+            "latency_ms": 87382.1,
+            "preprocess_ms": 2.59,
+            "roundtrip_ms": 88215.27,
+            "free_psram": 4816872,
+            "free_sram": 230852,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 6,
+            "timestamp": "2026-12-04T06:50:42.214454+00:00"
+        },
+        {
+            "index": 6,
+            "image": "images/bees-249-_jpg.rf.46464d0c483c1403db67ddffbe3678c5.jpg",
+            "label": "labels/bees-249-_jpg.rf.46464d0c483c1403db67ddffbe3678c5.txt",
+            "primary_class": "Bees",
+            "classes": [
+                "Bees"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "box_xyxy_norm": [
+                        0.372266,
+                        0.207422,
+                        0.958984,
+                        0.691016
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.406302,
+                        0.170781,
+                        0.865625,
+                        0.700729
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        78.01,
+                        32.79,
+                        166.2,
+                        134.54
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 1,
+            "top_class_name": "Bees",
+            "top_confidence": 0.675781,
+            "latency_ms": 87362.76,
+            "preprocess_ms": 2.73,
+            "roundtrip_ms": 88324.46,
+            "free_psram": 4816872,
+            "free_sram": 230840,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 7,
+            "timestamp": "2026-12-04T06:52:10.641797+00:00"
+        },
+        {
+            "index": 7,
+            "image": "images/bees-261-_jpg.rf.c935e1444bf373543dd0b263e2e3d723.jpg",
+            "label": "labels/bees-261-_jpg.rf.c935e1444bf373543dd0b263e2e3d723.txt",
+            "primary_class": "Bees",
+            "classes": [
+                "Bees"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "box_xyxy_norm": [
+                        0.474219,
+                        0.146484,
+                        0.857031,
+                        0.631641
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.769531,
+                    "box_xyxy_norm": [
+                        0.429896,
+                        0.135417,
+                        0.794948,
+                        0.59474
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 1,
+                    "class_name": "Bees",
+                    "confidence": 0.769531,
+                    "box_xyxy_px": [
+                        82.54,
+                        26.0,
+                        152.63,
+                        114.19
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 1,
+            "top_class_name": "Bees",
+            "top_confidence": 0.769531,
+            "latency_ms": 87373.31,
+            "preprocess_ms": 2.96,
+            "roundtrip_ms": 88446.03,
+            "free_psram": 4816872,
+            "free_sram": 230848,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 8,
+            "timestamp": "2026-12-04T06:53:39.171812+00:00"
+        },
+        {
+            "index": 8,
+            "image": "images/beetle-177-_jpg.rf.d644ef9479f51b6ec068aa5e458e3b8e.jpg",
+            "label": "labels/beetle-177-_jpg.rf.d644ef9479f51b6ec068aa5e458e3b8e.txt",
+            "primary_class": "Beetles",
+            "classes": [
+                "Beetles"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "box_xyxy_norm": [
+                        0.116406,
+                        0.230469,
+                        0.546094,
+                        0.575781
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.129531,
+                        0.200208,
+                        0.553542,
+                        0.600625
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        24.87,
+                        38.44,
+                        106.28,
+                        115.32
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 2,
+            "top_class_name": "Beetles",
+            "top_confidence": 0.675781,
+            "latency_ms": 87371.22,
+            "preprocess_ms": 2.6,
+            "roundtrip_ms": 88029.99,
+            "free_psram": 4816872,
+            "free_sram": 230844,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 9,
+            "timestamp": "2026-12-04T06:55:07.272986+00:00"
+        },
+        {
+            "index": 9,
+            "image": "images/beetle-184-_jpg.rf.4bf3bb36d1d80ce6d9a8aac7da892c8e.jpg",
+            "label": "labels/beetle-184-_jpg.rf.4bf3bb36d1d80ce6d9a8aac7da892c8e.txt",
+            "primary_class": "Beetles",
+            "classes": [
+                "Beetles"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "box_xyxy_norm": [
+                        0.300781,
+                        0.158984,
+                        0.641406,
+                        0.641016
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.194323,
+                        0.123646,
+                        0.724323,
+                        0.936302
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        37.31,
+                        23.74,
+                        139.07,
+                        179.77
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 2,
+            "top_class_name": "Beetles",
+            "top_confidence": 0.675781,
+            "latency_ms": 87369.91,
+            "preprocess_ms": 2.83,
+            "roundtrip_ms": 88167.72,
+            "free_psram": 4816872,
+            "free_sram": 230836,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 10,
+            "timestamp": "2026-12-04T06:56:35.521395+00:00"
+        },
+        {
+            "index": 10,
+            "image": "images/beetle-418-_jpg.rf.02ccfdbf8d9f0f3263d010690c70af07.jpg",
+            "label": "labels/beetle-418-_jpg.rf.02ccfdbf8d9f0f3263d010690c70af07.txt",
+            "primary_class": "Beetles",
+            "classes": [
+                "Beetles"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "box_xyxy_norm": [
+                        0.426953,
+                        0.228125,
+                        0.651172,
+                        0.41875
+                    ]
+                },
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "box_xyxy_norm": [
+                        0.567187,
+                        0.485938,
+                        0.753125,
+                        0.69375
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.769531,
+                    "box_xyxy_norm": [
+                        0.429896,
+                        0.22375,
+                        0.653646,
+                        0.435781
+                    ]
+                },
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.324219,
+                    "box_xyxy_norm": [
+                        0.588854,
+                        0.441667,
+                        0.75375,
+                        0.665417
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.769531,
+                    "box_xyxy_px": [
+                        82.54,
+                        42.96,
+                        125.5,
+                        83.67
+                    ]
+                },
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.324219,
+                    "box_xyxy_px": [
+                        113.06,
+                        84.8,
+                        144.72,
+                        127.76
+                    ]
+                }
+            ],
+            "num_detections": 2,
+            "top_class_id": 2,
+            "top_class_name": "Beetles",
+            "top_confidence": 0.769531,
+            "latency_ms": 87380.03,
+            "preprocess_ms": 3.13,
+            "roundtrip_ms": 88090.75,
+            "free_psram": 4816872,
+            "free_sram": 230840,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 11,
+            "timestamp": "2026-12-04T06:58:03.695042+00:00"
+        },
+        {
+            "index": 11,
+            "image": "images/beetle-64-_jpg.rf.b99969f3e06ec5a844b52ed7ccd625aa.jpg",
+            "label": "labels/beetle-64-_jpg.rf.b99969f3e06ec5a844b52ed7ccd625aa.txt",
+            "primary_class": "Beetles",
+            "classes": [
+                "Beetles"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "box_xyxy_norm": [
+                        0.189453,
+                        0.230859,
+                        0.805859,
+                        0.855078
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.8125,
+                    "box_xyxy_norm": [
+                        0.176667,
+                        0.200208,
+                        0.883281,
+                        0.9775
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.8125,
+                    "box_xyxy_px": [
+                        33.92,
+                        38.44,
+                        169.59,
+                        187.68
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 2,
+            "top_class_name": "Beetles",
+            "top_confidence": 0.8125,
+            "latency_ms": 87378.59,
+            "preprocess_ms": 2.87,
+            "roundtrip_ms": 88231.35,
+            "free_psram": 4816872,
+            "free_sram": 230868,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 12,
+            "timestamp": "2026-12-04T06:59:32.003530+00:00"
+        },
+        {
+            "index": 12,
+            "image": "images/catterpillar-101-_jpg.rf.d74e8623b0c9ddd0b23d6cabcb4e3e94.jpg",
+            "label": "labels/catterpillar-101-_jpg.rf.d74e8623b0c9ddd0b23d6cabcb4e3e94.txt",
+            "primary_class": "Caterpillars",
+            "classes": [
+                "Caterpillars"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "box_xyxy_norm": [
+                        0.411328,
+                        0.2,
+                        0.726172,
+                        0.9
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.324219,
+                    "box_xyxy_norm": [
+                        0.394531,
+                        0.200208,
+                        0.783177,
+                        0.930417
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.324219,
+                    "box_xyxy_px": [
+                        75.75,
+                        38.44,
+                        150.37,
+                        178.64
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 3,
+            "top_class_name": "Caterpillars",
+            "top_confidence": 0.324219,
+            "latency_ms": 87396.66,
+            "preprocess_ms": 3.77,
+            "roundtrip_ms": 88312.89,
+            "free_psram": 4816872,
+            "free_sram": 230872,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 13,
+            "timestamp": "2026-12-04T07:01:00.395810+00:00"
+        },
+        {
+            "index": 13,
+            "image": "images/catterpillar-122-_jpg.rf.8006cda4153227ebeffc5e1593490cbe.jpg",
+            "label": "labels/catterpillar-122-_jpg.rf.8006cda4153227ebeffc5e1593490cbe.txt",
+            "primary_class": "Caterpillars",
+            "classes": [
+                "Caterpillars"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "box_xyxy_norm": [
+                        0.575391,
+                        0.721875,
+                        0.968359,
+                        0.826562
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.324219,
+                    "box_xyxy_norm": [
+                        0.565312,
+                        0.653646,
+                        0.989271,
+                        0.877396
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.324219,
+                    "box_xyxy_px": [
+                        108.54,
+                        125.5,
+                        189.94,
+                        168.46
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 3,
+            "top_class_name": "Caterpillars",
+            "top_confidence": 0.324219,
+            "latency_ms": 87373.87,
+            "preprocess_ms": 2.99,
+            "roundtrip_ms": 88939.29,
+            "free_psram": 4816872,
+            "free_sram": 230856,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 14,
+            "timestamp": "2026-12-04T07:02:29.414235+00:00"
+        },
+        {
+            "index": 14,
+            "image": "images/catterpillar-128-_jpg.rf.b4d158742d3db26106341f560a18c69c.jpg",
+            "label": "labels/catterpillar-128-_jpg.rf.b4d158742d3db26106341f560a18c69c.txt",
+            "primary_class": "Caterpillars",
+            "classes": [
+                "Caterpillars"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "box_xyxy_norm": [
+                        0.063672,
+                        0.372266,
+                        0.369141,
+                        0.573047
+                    ]
+                },
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "box_xyxy_norm": [
+                        0.144922,
+                        0.575781,
+                        0.609766,
+                        0.792969
+                    ]
+                },
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "box_xyxy_norm": [
+                        0.621094,
+                        0.619531,
+                        0.863281,
+                        0.869531
+                    ]
+                },
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "box_xyxy_norm": [
+                        0.321484,
+                        0.126953,
+                        0.739453,
+                        0.369922
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.726562,
+                    "box_xyxy_norm": [
+                        0.317969,
+                        0.041198,
+                        0.718437,
+                        0.38276
+                    ]
+                },
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.053021,
+                        0.317969,
+                        0.37099,
+                        0.577083
+                    ]
+                },
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.621094,
+                    "box_xyxy_norm": [
+                        0.076562,
+                        0.465208,
+                        0.842083,
+                        0.948073
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.726562,
+                    "box_xyxy_px": [
+                        61.05,
+                        7.91,
+                        137.94,
+                        73.49
+                    ]
+                },
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        10.18,
+                        61.05,
+                        71.23,
+                        110.8
+                    ]
+                },
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.621094,
+                    "box_xyxy_px": [
+                        14.7,
+                        89.32,
+                        161.68,
+                        182.03
+                    ]
+                }
+            ],
+            "num_detections": 3,
+            "top_class_id": 3,
+            "top_class_name": "Caterpillars",
+            "top_confidence": 0.726562,
+            "latency_ms": 87361.38,
+            "preprocess_ms": 2.9,
+            "roundtrip_ms": 88345.31,
+            "free_psram": 4816872,
+            "free_sram": 230860,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 15,
+            "timestamp": "2026-12-04T07:03:57.838560+00:00"
+        },
+        {
+            "index": 15,
+            "image": "images/catterpillar-315-_jpg.rf.043036526e7698daa3b3781196ed6bcd.jpg",
+            "label": "labels/catterpillar-315-_jpg.rf.043036526e7698daa3b3781196ed6bcd.txt",
+            "primary_class": "Caterpillars",
+            "classes": [
+                "Caterpillars"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "box_xyxy_norm": [
+                        0.394531,
+                        0.130469,
+                        0.560156,
+                        0.925781
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.621094,
+                    "box_xyxy_norm": [
+                        0.300312,
+                        0.017656,
+                        0.712552,
+                        0.971615
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.621094,
+                    "box_xyxy_px": [
+                        57.66,
+                        3.39,
+                        136.81,
+                        186.55
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 6,
+            "top_class_name": "Grasshoppers",
+            "top_confidence": 0.621094,
+            "latency_ms": 87384.08,
+            "preprocess_ms": 3.29,
+            "roundtrip_ms": 88280.6,
+            "free_psram": 4816872,
+            "free_sram": 230824,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 16,
+            "timestamp": "2026-12-04T07:05:26.199892+00:00"
+        },
+        {
+            "index": 16,
+            "image": "images/earthworms-151-_jpg.rf.f642821662264a28fcf741329e9f8f05.jpg",
+            "label": "labels/earthworms-151-_jpg.rf.f642821662264a28fcf741329e9f8f05.txt",
+            "primary_class": "Earthworms",
+            "classes": [
+                "Earthworms"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "box_xyxy_norm": [
+                        0.364844,
+                        0.778516,
+                        0.542969,
+                        0.821484
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [],
+            "predictions_192px": [],
+            "num_detections": 0,
+            "top_class_id": 3,
+            "top_class_name": "Caterpillars",
+            "top_confidence": 0.152344,
+            "latency_ms": 87380.31,
+            "preprocess_ms": 3.06,
+            "roundtrip_ms": 88462.55,
+            "free_psram": 4816872,
+            "free_sram": 230820,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 17,
+            "timestamp": "2026-12-04T07:06:54.741975+00:00"
+        },
+        {
+            "index": 17,
+            "image": "images/earthworms-154-_jpg.rf.2a68245034d4a480ae9189ad7ddd2d4f.jpg",
+            "label": "labels/earthworms-154-_jpg.rf.2a68245034d4a480ae9189ad7ddd2d4f.txt",
+            "primary_class": "Earthworms",
+            "classes": [
+                "Earthworms"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "box_xyxy_norm": [
+                        0.330078,
+                        0.388672,
+                        0.563672,
+                        0.556641
+                    ]
+                },
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "box_xyxy_norm": [
+                        0.546484,
+                        0.170703,
+                        0.717578,
+                        0.335547
+                    ]
+                },
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "box_xyxy_norm": [
+                        0.44375,
+                        0.622656,
+                        0.682812,
+                        0.828906
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [],
+            "predictions_192px": [],
+            "num_detections": 0,
+            "top_class_id": 4,
+            "top_class_name": "Earthworms",
+            "top_confidence": 0.273438,
+            "latency_ms": 87337.82,
+            "preprocess_ms": 3.2,
+            "roundtrip_ms": 88600.56,
+            "free_psram": 4816872,
+            "free_sram": 230816,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 18,
+            "timestamp": "2026-12-04T07:08:23.402981+00:00"
+        },
+        {
+            "index": 18,
+            "image": "images/earthworms-262-_jpg.rf.1e965e366ca101ed9fa7d7333be4afc6.jpg",
+            "label": "labels/earthworms-262-_jpg.rf.1e965e366ca101ed9fa7d7333be4afc6.txt",
+            "primary_class": "Earthworms",
+            "classes": [
+                "Earthworms"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "box_xyxy_norm": [
+                        0.032031,
+                        0.080078,
+                        0.910156,
+                        0.843359
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "confidence": 0.875,
+                    "box_xyxy_norm": [
+                        0.0,
+                        0.0,
+                        0.995208,
+                        0.995208
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "confidence": 0.875,
+                    "box_xyxy_px": [
+                        0.0,
+                        0.0,
+                        191.08,
+                        191.08
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 4,
+            "top_class_name": "Earthworms",
+            "top_confidence": 0.875,
+            "latency_ms": 87386.31,
+            "preprocess_ms": 2.69,
+            "roundtrip_ms": 88776.03,
+            "free_psram": 4816872,
+            "free_sram": 230808,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 19,
+            "timestamp": "2026-12-04T07:09:52.257509+00:00"
+        },
+        {
+            "index": 19,
+            "image": "images/earthworms-296-_jpg.rf.7198fe226545bb4bb110d1dd046579eb.jpg",
+            "label": "labels/earthworms-296-_jpg.rf.7198fe226545bb4bb110d1dd046579eb.txt",
+            "primary_class": "Earthworms",
+            "classes": [
+                "Earthworms"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "box_xyxy_norm": [
+                        0.474609,
+                        0.251172,
+                        0.594141,
+                        0.751953
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.435781,
+                        0.229635,
+                        0.64776,
+                        0.830312
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        83.67,
+                        44.09,
+                        124.37,
+                        159.42
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 4,
+            "top_class_name": "Earthworms",
+            "top_confidence": 0.675781,
+            "latency_ms": 87327.05,
+            "preprocess_ms": 12.65,
+            "roundtrip_ms": 88519.55,
+            "free_psram": 4816872,
+            "free_sram": 230808,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 20,
+            "timestamp": "2026-12-04T07:11:20.870367+00:00"
+        },
+        {
+            "index": 20,
+            "image": "images/earwig-111-_jpg.rf.83d270d8357f342dac0f869570b6d160.jpg",
+            "label": "labels/earwig-111-_jpg.rf.83d270d8357f342dac0f869570b6d160.txt",
+            "primary_class": "Earwigs",
+            "classes": [
+                "Earwigs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.2625,
+                        0.055859,
+                        0.521875,
+                        0.273828
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.752344,
+                        0.139063,
+                        0.874219,
+                        0.279687
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.126953,
+                        0.157422,
+                        0.276172,
+                        0.286328
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.007031,
+                        0.276953,
+                        0.266406,
+                        0.421484
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.010938,
+                        0.438672,
+                        0.10625,
+                        0.791016
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.086328,
+                        0.41875,
+                        0.201172,
+                        0.767188
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.161328,
+                        0.453125,
+                        0.296484,
+                        0.745313
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.264844,
+                        0.421484,
+                        0.471094,
+                        0.658203
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.301953,
+                        0.583594,
+                        0.418359,
+                        0.710156
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.328906,
+                        0.212109,
+                        0.524219,
+                        0.517578
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.238281,
+                        0.289844,
+                        0.463281,
+                        0.485156
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.378906,
+                    "box_xyxy_norm": [
+                        0.10599,
+                        0.053021,
+                        0.577083,
+                        0.535885
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.378906,
+                    "box_xyxy_px": [
+                        20.35,
+                        10.18,
+                        110.8,
+                        102.89
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 5,
+            "top_class_name": "Earwigs",
+            "top_confidence": 0.378906,
+            "latency_ms": 87332.33,
+            "preprocess_ms": 14.39,
+            "roundtrip_ms": 88174.66,
+            "free_psram": 4816872,
+            "free_sram": 230812,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 21,
+            "timestamp": "2026-12-04T07:12:49.136895+00:00"
+        },
+        {
+            "index": 21,
+            "image": "images/earwig-164-_jpg.rf.12d3fa6846690c5bd9cc503d47798336.jpg",
+            "label": "labels/earwig-164-_jpg.rf.12d3fa6846690c5bd9cc503d47798336.txt",
+            "primary_class": "Earwigs",
+            "classes": [
+                "Earwigs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.275,
+                        0.195312,
+                        0.75625,
+                        0.764062
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.769531,
+                    "box_xyxy_norm": [
+                        0.241458,
+                        0.229635,
+                        0.747865,
+                        0.783177
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.769531,
+                    "box_xyxy_px": [
+                        46.36,
+                        44.09,
+                        143.59,
+                        150.37
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 5,
+            "top_class_name": "Earwigs",
+            "top_confidence": 0.769531,
+            "latency_ms": 87396.32,
+            "preprocess_ms": 3.28,
+            "roundtrip_ms": 88648.72,
+            "free_psram": 4816872,
+            "free_sram": 230704,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 22,
+            "timestamp": "2026-12-04T07:14:17.875602+00:00"
+        },
+        {
+            "index": 22,
+            "image": "images/earwig-33-_jpg.rf.8d8eeea40a431e386522379770b07dce.jpg",
+            "label": "labels/earwig-33-_jpg.rf.8d8eeea40a431e386522379770b07dce.txt",
+            "primary_class": "Earwigs",
+            "classes": [
+                "Earwigs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.15625,
+                        0.0,
+                        1.0,
+                        0.885938
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.621094,
+                    "box_xyxy_norm": [
+                        0.111875,
+                        0.0,
+                        0.995208,
+                        0.90099
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.378906,
+                    "box_xyxy_norm": [
+                        0.135417,
+                        0.0,
+                        0.995208,
+                        0.895052
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.621094,
+                    "box_xyxy_px": [
+                        21.48,
+                        0.0,
+                        191.08,
+                        172.99
+                    ]
+                },
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.378906,
+                    "box_xyxy_px": [
+                        26.0,
+                        0.0,
+                        191.08,
+                        171.85
+                    ]
+                }
+            ],
+            "num_detections": 2,
+            "top_class_id": 2,
+            "top_class_name": "Beetles",
+            "top_confidence": 0.621094,
+            "latency_ms": 87383.62,
+            "preprocess_ms": 13.45,
+            "roundtrip_ms": 88537.15,
+            "free_psram": 4816872,
+            "free_sram": 230712,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 23,
+            "timestamp": "2026-12-04T07:15:46.500508+00:00"
+        },
+        {
+            "index": 23,
+            "image": "images/earwig-417-_jpg.rf.1edc63b241d8a145da3ac91bfce67979.jpg",
+            "label": "labels/earwig-417-_jpg.rf.1edc63b241d8a145da3ac91bfce67979.txt",
+            "primary_class": "Earwigs",
+            "classes": [
+                "Earwigs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "box_xyxy_norm": [
+                        0.060156,
+                        0.260937,
+                        0.821094,
+                        0.845312
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.875,
+                    "box_xyxy_norm": [
+                        0.023542,
+                        0.229635,
+                        0.847969,
+                        0.924531
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 5,
+                    "class_name": "Earwigs",
+                    "confidence": 0.875,
+                    "box_xyxy_px": [
+                        4.52,
+                        44.09,
+                        162.81,
+                        177.51
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 5,
+            "top_class_name": "Earwigs",
+            "top_confidence": 0.875,
+            "latency_ms": 87384.09,
+            "preprocess_ms": 14.12,
+            "roundtrip_ms": 88324.95,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 24,
+            "timestamp": "2026-12-04T07:17:14.932759+00:00"
+        },
+        {
+            "index": 24,
+            "image": "images/grasshopper-235-_jpg.rf.7f13b491f2ec79260b7614fe814eb9c4.jpg",
+            "label": "labels/grasshopper-235-_jpg.rf.7f13b491f2ec79260b7614fe814eb9c4.txt",
+            "primary_class": "Grasshoppers",
+            "classes": [
+                "Grasshoppers"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "box_xyxy_norm": [
+                        0.092187,
+                        0.078906,
+                        0.882812,
+                        0.885156
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.769531,
+                    "box_xyxy_norm": [
+                        0.047083,
+                        0.058906,
+                        0.942188,
+                        0.953958
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.769531,
+                    "box_xyxy_px": [
+                        9.04,
+                        11.31,
+                        180.9,
+                        183.16
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 6,
+            "top_class_name": "Grasshoppers",
+            "top_confidence": 0.769531,
+            "latency_ms": 87372.41,
+            "preprocess_ms": 14.07,
+            "roundtrip_ms": 88495.79,
+            "free_psram": 4816872,
+            "free_sram": 230700,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 25,
+            "timestamp": "2026-12-04T07:18:43.538656+00:00"
+        },
+        {
+            "index": 25,
+            "image": "images/grasshopper-430-_jpg.rf.cda8d9a8d8c81abac898bb4263ac5041.jpg",
+            "label": "labels/grasshopper-430-_jpg.rf.cda8d9a8d8c81abac898bb4263ac5041.txt",
+            "primary_class": "Grasshoppers",
+            "classes": [
+                "Grasshoppers"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "box_xyxy_norm": [
+                        0.613672,
+                        0.095313,
+                        0.911328,
+                        0.53125
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.621094,
+                    "box_xyxy_norm": [
+                        0.582969,
+                        0.123646,
+                        0.924531,
+                        0.512292
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.621094,
+                    "box_xyxy_px": [
+                        111.93,
+                        23.74,
+                        177.51,
+                        98.36
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 6,
+            "top_class_name": "Grasshoppers",
+            "top_confidence": 0.621094,
+            "latency_ms": 87386.07,
+            "preprocess_ms": 14.82,
+            "roundtrip_ms": 88472.21,
+            "free_psram": 4816872,
+            "free_sram": 230692,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 26,
+            "timestamp": "2026-12-04T07:20:12.116194+00:00"
+        },
+        {
+            "index": 26,
+            "image": "images/grasshopper-466-_jpg.rf.e899f9393625d119596451d6af129b68.jpg",
+            "label": "labels/grasshopper-466-_jpg.rf.e899f9393625d119596451d6af129b68.txt",
+            "primary_class": "Grasshoppers",
+            "classes": [
+                "Grasshoppers"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "box_xyxy_norm": [
+                        0.000391,
+                        0.1875,
+                        0.743359,
+                        1.0
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.847656,
+                    "box_xyxy_norm": [
+                        0.0,
+                        0.0,
+                        0.995208,
+                        0.995208
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.847656,
+                    "box_xyxy_px": [
+                        0.0,
+                        0.0,
+                        191.08,
+                        191.08
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 6,
+            "top_class_name": "Grasshoppers",
+            "top_confidence": 0.847656,
+            "latency_ms": 87365.3,
+            "preprocess_ms": 15.04,
+            "roundtrip_ms": 88249.56,
+            "free_psram": 4816872,
+            "free_sram": 230704,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 27,
+            "timestamp": "2026-12-04T07:21:40.486857+00:00"
+        },
+        {
+            "index": 27,
+            "image": "images/grasshopper-79-_jpg.rf.262003e7657d4afad07ccbc41fb2eb43.jpg",
+            "label": "labels/grasshopper-79-_jpg.rf.262003e7657d4afad07ccbc41fb2eb43.txt",
+            "primary_class": "Grasshoppers",
+            "classes": [
+                "Grasshoppers"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "box_xyxy_norm": [
+                        0.047266,
+                        0.107422,
+                        0.823047,
+                        0.789453
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.558594,
+                    "box_xyxy_norm": [
+                        0.017656,
+                        0.029427,
+                        0.90099,
+                        0.794948
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 6,
+                    "class_name": "Grasshoppers",
+                    "confidence": 0.558594,
+                    "box_xyxy_px": [
+                        3.39,
+                        5.65,
+                        172.99,
+                        152.63
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 6,
+            "top_class_name": "Grasshoppers",
+            "top_confidence": 0.558594,
+            "latency_ms": 87380.91,
+            "preprocess_ms": 14.8,
+            "roundtrip_ms": 88453.17,
+            "free_psram": 4816872,
+            "free_sram": 230696,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 28,
+            "timestamp": "2026-12-04T07:23:09.050416+00:00"
+        },
+        {
+            "index": 28,
+            "image": "images/moth-126-_jpg.rf.b322a8cd8d590df75a3060caa84aa369.jpg",
+            "label": "labels/moth-126-_jpg.rf.b322a8cd8d590df75a3060caa84aa369.txt",
+            "primary_class": "Moths",
+            "classes": [
+                "Moths"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "box_xyxy_norm": [
+                        0.144922,
+                        0.1,
+                        0.858203,
+                        0.892188
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.847656,
+                    "box_xyxy_norm": [
+                        0.141302,
+                        0.023542,
+                        0.87151,
+                        0.895052
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.847656,
+                    "box_xyxy_px": [
+                        27.13,
+                        4.52,
+                        167.33,
+                        171.85
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 7,
+            "top_class_name": "Moths",
+            "top_confidence": 0.847656,
+            "latency_ms": 87368.54,
+            "preprocess_ms": 15.36,
+            "roundtrip_ms": 88834.87,
+            "free_psram": 4816872,
+            "free_sram": 230696,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 29,
+            "timestamp": "2026-12-04T07:24:37.983351+00:00"
+        },
+        {
+            "index": 29,
+            "image": "images/moth-211-_jpg.rf.c405695104d582c6038f34520a5ed100.jpg",
+            "label": "labels/moth-211-_jpg.rf.c405695104d582c6038f34520a5ed100.txt",
+            "primary_class": "Moths",
+            "classes": [
+                "Moths"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "box_xyxy_norm": [
+                        0.213281,
+                        0.026562,
+                        0.874219,
+                        0.959375
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.875,
+                    "box_xyxy_norm": [
+                        0.176667,
+                        0.0,
+                        0.930417,
+                        0.995208
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.875,
+                    "box_xyxy_px": [
+                        33.92,
+                        0.0,
+                        178.64,
+                        191.08
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 7,
+            "top_class_name": "Moths",
+            "top_confidence": 0.875,
+            "latency_ms": 87376.33,
+            "preprocess_ms": 15.65,
+            "roundtrip_ms": 88317.48,
+            "free_psram": 4816872,
+            "free_sram": 230696,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 30,
+            "timestamp": "2026-12-04T07:26:06.401241+00:00"
+        },
+        {
+            "index": 30,
+            "image": "images/moth-33-_jpg.rf.7bb9b5a8c4de0312a2c21d6bb8d05b88.jpg",
+            "label": "labels/moth-33-_jpg.rf.7bb9b5a8c4de0312a2c21d6bb8d05b88.txt",
+            "primary_class": "Moths",
+            "classes": [
+                "Moths"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "box_xyxy_norm": [
+                        0.124219,
+                        0.065625,
+                        0.899219,
+                        0.93125
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.064792,
+                        0.0,
+                        0.971615,
+                        0.953958
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        12.44,
+                        0.0,
+                        186.55,
+                        183.16
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 7,
+            "top_class_name": "Moths",
+            "top_confidence": 0.675781,
+            "latency_ms": 87373.05,
+            "preprocess_ms": 16.04,
+            "roundtrip_ms": 88645.46,
+            "free_psram": 4816872,
+            "free_sram": 230704,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 31,
+            "timestamp": "2026-12-04T07:27:35.147919+00:00"
+        },
+        {
+            "index": 31,
+            "image": "images/moth-55-_jpg.rf.80b38d7fab30bc9533d4faf9cc933055.jpg",
+            "label": "labels/moth-55-_jpg.rf.80b38d7fab30bc9533d4faf9cc933055.txt",
+            "primary_class": "Moths",
+            "classes": [
+                "Moths"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "box_xyxy_norm": [
+                        0.114453,
+                        0.030859,
+                        0.883984,
+                        0.725391
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.875,
+                    "box_xyxy_norm": [
+                        0.094219,
+                        0.011771,
+                        0.918646,
+                        0.812656
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 7,
+                    "class_name": "Moths",
+                    "confidence": 0.875,
+                    "box_xyxy_px": [
+                        18.09,
+                        2.26,
+                        176.38,
+                        156.03
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 7,
+            "top_class_name": "Moths",
+            "top_confidence": 0.875,
+            "latency_ms": 87383.84,
+            "preprocess_ms": 4.38,
+            "roundtrip_ms": 88327.12,
+            "free_psram": 4816872,
+            "free_sram": 230688,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 32,
+            "timestamp": "2026-12-04T07:29:03.586597+00:00"
+        },
+        {
+            "index": 32,
+            "image": "images/slug-237-_jpg.rf.cedf3731f7dc4b5e31c5c543953aab4c.jpg",
+            "label": "labels/slug-237-_jpg.rf.cedf3731f7dc4b5e31c5c543953aab4c.txt",
+            "primary_class": "Slugs",
+            "classes": [
+                "Slugs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "box_xyxy_norm": [
+                        0.189062,
+                        0.128125,
+                        1.0,
+                        0.804688
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "confidence": 0.847656,
+                    "box_xyxy_norm": [
+                        0.111875,
+                        0.0,
+                        0.995208,
+                        0.90099
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "confidence": 0.847656,
+                    "box_xyxy_px": [
+                        21.48,
+                        0.0,
+                        191.08,
+                        172.99
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 8,
+            "top_class_name": "Slugs",
+            "top_confidence": 0.847656,
+            "latency_ms": 87359.25,
+            "preprocess_ms": 16.23,
+            "roundtrip_ms": 88441.71,
+            "free_psram": 4816872,
+            "free_sram": 230704,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 33,
+            "timestamp": "2026-12-04T07:30:32.138527+00:00"
+        },
+        {
+            "index": 33,
+            "image": "images/slug-284-_jpg.rf.946ebbaff9e38d5770404fb2a19886a2.jpg",
+            "label": "labels/slug-284-_jpg.rf.946ebbaff9e38d5770404fb2a19886a2.txt",
+            "primary_class": "Slugs",
+            "classes": [
+                "Slugs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "box_xyxy_norm": [
+                        0.127344,
+                        0.291406,
+                        0.944531,
+                        0.641406
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.141302,
+                        0.341562,
+                        0.965729,
+                        0.671302
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        27.13,
+                        65.58,
+                        185.42,
+                        128.89
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 8,
+            "top_class_name": "Slugs",
+            "top_confidence": 0.675781,
+            "latency_ms": 87399.62,
+            "preprocess_ms": 16.29,
+            "roundtrip_ms": 88566.74,
+            "free_psram": 4816872,
+            "free_sram": 230704,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 34,
+            "timestamp": "2026-12-04T07:32:00.789128+00:00"
+        },
+        {
+            "index": 34,
+            "image": "images/slug-339-_jpg.rf.d829aeb86ab50d46aeace0bd3e37886e.jpg",
+            "label": "labels/slug-339-_jpg.rf.d829aeb86ab50d46aeace0bd3e37886e.txt",
+            "primary_class": "Slugs",
+            "classes": [
+                "Slugs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "box_xyxy_norm": [
+                        0.449609,
+                        0.373437,
+                        0.541016,
+                        0.50625
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.441406,
+                    "box_xyxy_norm": [
+                        0.0,
+                        0.217865,
+                        0.335677,
+                        0.48875
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 3,
+                    "class_name": "Caterpillars",
+                    "confidence": 0.441406,
+                    "box_xyxy_px": [
+                        0.0,
+                        41.83,
+                        64.45,
+                        93.84
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 3,
+            "top_class_name": "Caterpillars",
+            "top_confidence": 0.441406,
+            "latency_ms": 87368.67,
+            "preprocess_ms": 16.78,
+            "roundtrip_ms": 88689.53,
+            "free_psram": 4816872,
+            "free_sram": 230712,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 35,
+            "timestamp": "2026-12-04T07:33:29.579775+00:00"
+        },
+        {
+            "index": 35,
+            "image": "images/slug-93-_jpg.rf.57196a9227831aadb00bba97e6c8e59e.jpg",
+            "label": "labels/slug-93-_jpg.rf.57196a9227831aadb00bba97e6c8e59e.txt",
+            "primary_class": "Slugs",
+            "classes": [
+                "Slugs"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "box_xyxy_norm": [
+                        0.127734,
+                        0.205469,
+                        0.897266,
+                        0.860156
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "confidence": 0.558594,
+                    "box_xyxy_norm": [
+                        0.741979,
+                        0.005885,
+                        1.0,
+                        0.276771
+                    ]
+                },
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "confidence": 0.378906,
+                    "box_xyxy_norm": [
+                        0.070677,
+                        0.188438,
+                        0.87151,
+                        0.87151
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 4,
+                    "class_name": "Earthworms",
+                    "confidence": 0.558594,
+                    "box_xyxy_px": [
+                        142.46,
+                        1.13,
+                        192.0,
+                        53.14
+                    ]
+                },
+                {
+                    "class_id": 8,
+                    "class_name": "Slugs",
+                    "confidence": 0.378906,
+                    "box_xyxy_px": [
+                        13.57,
+                        36.18,
+                        167.33,
+                        167.33
+                    ]
+                }
+            ],
+            "num_detections": 2,
+            "top_class_id": 4,
+            "top_class_name": "Earthworms",
+            "top_confidence": 0.558594,
+            "latency_ms": 87349.55,
+            "preprocess_ms": 11.41,
+            "roundtrip_ms": 88854.12,
+            "free_psram": 4816872,
+            "free_sram": 230696,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 36,
+            "timestamp": "2026-12-04T07:34:58.546426+00:00"
+        },
+        {
+            "index": 36,
+            "image": "images/snail-188-_jpg.rf.86582b0adcff970c9847a711380fcfb8.jpg",
+            "label": "labels/snail-188-_jpg.rf.86582b0adcff970c9847a711380fcfb8.txt",
+            "primary_class": "Snails",
+            "classes": [
+                "Snails"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "box_xyxy_norm": [
+                        0.271484,
+                        0.325781,
+                        0.858203,
+                        0.650781
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.8125,
+                    "box_xyxy_norm": [
+                        0.235521,
+                        0.247344,
+                        0.824427,
+                        0.718437
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.8125,
+                    "box_xyxy_px": [
+                        45.22,
+                        47.49,
+                        158.29,
+                        137.94
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 9,
+            "top_class_name": "Snails",
+            "top_confidence": 0.8125,
+            "latency_ms": 87369.84,
+            "preprocess_ms": 11.62,
+            "roundtrip_ms": 88265.37,
+            "free_psram": 4816872,
+            "free_sram": 230704,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 37,
+            "timestamp": "2026-12-04T07:36:26.923722+00:00"
+        },
+        {
+            "index": 37,
+            "image": "images/snail-200-_jpg.rf.4895e9749d58f00f6277f51ab867f9d3.jpg",
+            "label": "labels/snail-200-_jpg.rf.4895e9749d58f00f6277f51ab867f9d3.txt",
+            "primary_class": "Snails",
+            "classes": [
+                "Snails"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "box_xyxy_norm": [
+                        0.137109,
+                        0.203125,
+                        0.858203,
+                        0.853125
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.8125,
+                    "box_xyxy_norm": [
+                        0.100104,
+                        0.153125,
+                        0.983385,
+                        0.906875
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.8125,
+                    "box_xyxy_px": [
+                        19.22,
+                        29.4,
+                        188.81,
+                        174.12
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 9,
+            "top_class_name": "Snails",
+            "top_confidence": 0.8125,
+            "latency_ms": 87379.7,
+            "preprocess_ms": 11.69,
+            "roundtrip_ms": 88529.06,
+            "free_psram": 4816872,
+            "free_sram": 230704,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 38,
+            "timestamp": "2026-12-04T07:37:55.563045+00:00"
+        },
+        {
+            "index": 38,
+            "image": "images/snail-269-_jpg.rf.82e0bfbb6aa47090d3ab8b1d87f9fd27.jpg",
+            "label": "labels/snail-269-_jpg.rf.82e0bfbb6aa47090d3ab8b1d87f9fd27.txt",
+            "primary_class": "Snails",
+            "classes": [
+                "Snails"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "box_xyxy_norm": [
+                        0.267188,
+                        0.236328,
+                        0.646875,
+                        0.699609
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.265,
+                        0.217865,
+                        0.653646,
+                        0.700729
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        50.88,
+                        41.83,
+                        125.5,
+                        134.54
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 9,
+            "top_class_name": "Snails",
+            "top_confidence": 0.675781,
+            "latency_ms": 87399.45,
+            "preprocess_ms": 12.07,
+            "roundtrip_ms": 88304.17,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 39,
+            "timestamp": "2026-12-04T07:39:23.981055+00:00"
+        },
+        {
+            "index": 39,
+            "image": "images/snail-384-_jpg.rf.b761388f12440bdf09e31c5e4f4d4c1a.jpg",
+            "label": "labels/snail-384-_jpg.rf.b761388f12440bdf09e31c5e4f4d4c1a.txt",
+            "primary_class": "Snails",
+            "classes": [
+                "Snails"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "box_xyxy_norm": [
+                        0.220312,
+                        0.015625,
+                        0.520312,
+                        0.382812
+                    ]
+                },
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "box_xyxy_norm": [
+                        0.155469,
+                        0.404297,
+                        0.424219,
+                        0.848828
+                    ]
+                },
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "box_xyxy_norm": [
+                        0.489062,
+                        0.416016,
+                        0.965625,
+                        0.905859
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.875,
+                    "box_xyxy_norm": [
+                        0.453437,
+                        0.406302,
+                        0.983385,
+                        0.959844
+                    ]
+                },
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.726562,
+                    "box_xyxy_norm": [
+                        0.206094,
+                        0.005885,
+                        0.547656,
+                        0.394531
+                    ]
+                },
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.111875,
+                        0.38276,
+                        0.429896,
+                        0.842083
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.875,
+                    "box_xyxy_px": [
+                        87.06,
+                        78.01,
+                        188.81,
+                        184.29
+                    ]
+                },
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.726562,
+                    "box_xyxy_px": [
+                        39.57,
+                        1.13,
+                        105.15,
+                        75.75
+                    ]
+                },
+                {
+                    "class_id": 9,
+                    "class_name": "Snails",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        21.48,
+                        73.49,
+                        82.54,
+                        161.68
+                    ]
+                }
+            ],
+            "num_detections": 3,
+            "top_class_id": 9,
+            "top_class_name": "Snails",
+            "top_confidence": 0.875,
+            "latency_ms": 87366.11,
+            "preprocess_ms": 17.35,
+            "roundtrip_ms": 88316.27,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 40,
+            "timestamp": "2026-12-04T07:40:52.411253+00:00"
+        },
+        {
+            "index": 40,
+            "image": "images/wasp-578-_jpg.rf.7fa3e459726d319554ab134d967666be.jpg",
+            "label": "labels/wasp-578-_jpg.rf.7fa3e459726d319554ab134d967666be.txt",
+            "primary_class": "Wasps",
+            "classes": [
+                "Wasps"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "box_xyxy_norm": [
+                        0.045313,
+                        0.078516,
+                        0.934375,
+                        0.949609
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.898438,
+                    "box_xyxy_norm": [
+                        0.0,
+                        0.0,
+                        0.995208,
+                        0.995208
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.898438,
+                    "box_xyxy_px": [
+                        0.0,
+                        0.0,
+                        191.08,
+                        191.08
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 10,
+            "top_class_name": "Wasps",
+            "top_confidence": 0.898438,
+            "latency_ms": 87360.35,
+            "preprocess_ms": 10.25,
+            "roundtrip_ms": 88487.23,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 41,
+            "timestamp": "2026-12-04T07:42:20.992150+00:00"
+        },
+        {
+            "index": 41,
+            "image": "images/wasp-598-_jpg.rf.6fa148a3afee46acccad1b48e3c455a8.jpg",
+            "label": "labels/wasp-598-_jpg.rf.6fa148a3afee46acccad1b48e3c455a8.txt",
+            "primary_class": "Wasps",
+            "classes": [
+                "Wasps"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "box_xyxy_norm": [
+                        0.073047,
+                        0.051953,
+                        0.959766,
+                        0.944922
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.898438,
+                    "box_xyxy_norm": [
+                        0.0,
+                        0.0,
+                        0.995208,
+                        0.995208
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.898438,
+                    "box_xyxy_px": [
+                        0.0,
+                        0.0,
+                        191.08,
+                        191.08
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 10,
+            "top_class_name": "Wasps",
+            "top_confidence": 0.898438,
+            "latency_ms": 87372.26,
+            "preprocess_ms": 6.46,
+            "roundtrip_ms": 88280.36,
+            "free_psram": 4816872,
+            "free_sram": 230700,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 42,
+            "timestamp": "2026-12-04T07:43:49.355398+00:00"
+        },
+        {
+            "index": 42,
+            "image": "images/wasp-784-_jpg.rf.367d307ca66f2b02837557ed0df87cb7.jpg",
+            "label": "labels/wasp-784-_jpg.rf.367d307ca66f2b02837557ed0df87cb7.txt",
+            "primary_class": "Wasps",
+            "classes": [
+                "Wasps"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "box_xyxy_norm": [
+                        0.216016,
+                        0.154297,
+                        0.743359,
+                        0.919141
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.769531,
+                    "box_xyxy_norm": [
+                        0.123646,
+                        0.10599,
+                        0.865625,
+                        1.0
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.769531,
+                    "box_xyxy_px": [
+                        23.74,
+                        20.35,
+                        166.2,
+                        192.0
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 10,
+            "top_class_name": "Wasps",
+            "top_confidence": 0.769531,
+            "latency_ms": 87362.8,
+            "preprocess_ms": 6.28,
+            "roundtrip_ms": 88527.72,
+            "free_psram": 4816872,
+            "free_sram": 230696,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 43,
+            "timestamp": "2026-12-04T07:45:17.978631+00:00"
+        },
+        {
+            "index": 43,
+            "image": "images/wasp-813-_jpg.rf.acec24e93d6ded0715aea9c75fe69dd8.jpg",
+            "label": "labels/wasp-813-_jpg.rf.acec24e93d6ded0715aea9c75fe69dd8.txt",
+            "primary_class": "Wasps",
+            "classes": [
+                "Wasps"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "box_xyxy_norm": [
+                        0.263281,
+                        0.161719,
+                        0.819531,
+                        0.896094
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.847656,
+                    "box_xyxy_norm": [
+                        0.235521,
+                        0.265,
+                        0.895052,
+                        0.91276
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 10,
+                    "class_name": "Wasps",
+                    "confidence": 0.847656,
+                    "box_xyxy_px": [
+                        45.22,
+                        50.88,
+                        171.85,
+                        175.25
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 10,
+            "top_class_name": "Wasps",
+            "top_confidence": 0.847656,
+            "latency_ms": 87372.98,
+            "preprocess_ms": 6.05,
+            "roundtrip_ms": 88588.35,
+            "free_psram": 4816872,
+            "free_sram": 230696,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 44,
+            "timestamp": "2026-12-04T07:46:46.682776+00:00"
+        },
+        {
+            "index": 44,
+            "image": "images/Weevil-23-_jpg.rf.56a0b2711f53e4a6e2000b3f8ab104ba.jpg",
+            "label": "labels/Weevil-23-_jpg.rf.56a0b2711f53e4a6e2000b3f8ab104ba.txt",
+            "primary_class": "Weevils",
+            "classes": [
+                "Weevils"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "box_xyxy_norm": [
+                        0.040625,
+                        0.202344,
+                        0.9625,
+                        0.917969
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "confidence": 0.847656,
+                    "box_xyxy_norm": [
+                        0.023542,
+                        0.164896,
+                        0.965729,
+                        0.942188
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "confidence": 0.847656,
+                    "box_xyxy_px": [
+                        4.52,
+                        31.66,
+                        185.42,
+                        180.9
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 11,
+            "top_class_name": "Weevils",
+            "top_confidence": 0.847656,
+            "latency_ms": 87362.05,
+            "preprocess_ms": 12.27,
+            "roundtrip_ms": 89082.35,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 45,
+            "timestamp": "2026-12-04T07:48:15.870160+00:00"
+        },
+        {
+            "index": 45,
+            "image": "images/Weevil-28-_jpg.rf.8dce49a3abfddf6d6f349243573c5409.jpg",
+            "label": "labels/Weevil-28-_jpg.rf.8dce49a3abfddf6d6f349243573c5409.txt",
+            "primary_class": "Weevils",
+            "classes": [
+                "Weevils"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "box_xyxy_norm": [
+                        0.139063,
+                        0.220313,
+                        0.825,
+                        0.88125
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "confidence": 0.847656,
+                    "box_xyxy_norm": [
+                        0.058906,
+                        0.11776,
+                        0.906875,
+                        0.918646
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "confidence": 0.847656,
+                    "box_xyxy_px": [
+                        11.31,
+                        22.61,
+                        174.12,
+                        176.38
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 11,
+            "top_class_name": "Weevils",
+            "top_confidence": 0.847656,
+            "latency_ms": 87324.04,
+            "preprocess_ms": 15.26,
+            "roundtrip_ms": 88671.75,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 46,
+            "timestamp": "2026-12-04T07:49:44.654868+00:00"
+        },
+        {
+            "index": 46,
+            "image": "images/Weevil-418-_jpg.rf.8341fc9e7ce407d295b190a4445925c4.jpg",
+            "label": "labels/Weevil-418-_jpg.rf.8341fc9e7ce407d295b190a4445925c4.txt",
+            "primary_class": "Weevils",
+            "classes": [
+                "Weevils"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "box_xyxy_norm": [
+                        0.250781,
+                        0.064062,
+                        0.733594,
+                        0.926562
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.675781,
+                    "box_xyxy_norm": [
+                        0.235521,
+                        0.041198,
+                        0.730208,
+                        0.995208
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 2,
+                    "class_name": "Beetles",
+                    "confidence": 0.675781,
+                    "box_xyxy_px": [
+                        45.22,
+                        7.91,
+                        140.2,
+                        191.08
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 2,
+            "top_class_name": "Beetles",
+            "top_confidence": 0.675781,
+            "latency_ms": 87381.63,
+            "preprocess_ms": 13.35,
+            "roundtrip_ms": 88471.16,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 47,
+            "timestamp": "2026-12-04T07:51:13.237138+00:00"
+        },
+        {
+            "index": 47,
+            "image": "images/Weevil-57-_jpg.rf.db6c605d2c4d9a7cf01131a9ff8d3ab5.jpg",
+            "label": "labels/Weevil-57-_jpg.rf.db6c605d2c4d9a7cf01131a9ff8d3ab5.txt",
+            "primary_class": "Weevils",
+            "classes": [
+                "Weevils"
+            ],
+            "gt_boxes": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "box_xyxy_norm": [
+                        0.034766,
+                        0.055469,
+                        0.943359,
+                        0.933594
+                    ]
+                }
+            ],
+            "letterbox": {
+                "orig_w": 640,
+                "orig_h": 640,
+                "scale": 0.3,
+                "new_w": 192,
+                "new_h": 192,
+                "pad_left": 0,
+                "pad_top": 0,
+                "input_w": 192,
+                "input_h": 192
+            },
+            "predictions_norm": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "confidence": 0.898438,
+                    "box_xyxy_norm": [
+                        0.005885,
+                        0.0,
+                        1.0,
+                        0.995208
+                    ]
+                }
+            ],
+            "predictions_192px": [
+                {
+                    "class_id": 11,
+                    "class_name": "Weevils",
+                    "confidence": 0.898438,
+                    "box_xyxy_px": [
+                        1.13,
+                        0.0,
+                        192.0,
+                        191.08
+                    ]
+                }
+            ],
+            "num_detections": 1,
+            "top_class_id": 11,
+            "top_class_name": "Weevils",
+            "top_confidence": 0.898438,
+            "latency_ms": 87378.7,
+            "preprocess_ms": 13.84,
+            "roundtrip_ms": 88717.71,
+            "free_psram": 4816872,
+            "free_sram": 230708,
+            "arena_used_bytes": 667960,
+            "model_bytes": 2776816,
+            "esp32_completed_count": 48,
+            "timestamp": "2026-12-04T07:52:42.060934+00:00"
+        }
+    ]
+}

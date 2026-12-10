@@ -1,0 +1,127 @@
+{
+  "project": "CSE406_Project",
+  "phase": "Phase 3 - Baseline Freeze",
+  "hardware": {
+    "board": "ESP32-S3-WROOM-1 (N16R8)",
+    "cpu_mhz": 240,
+    "flash_mb": 16,
+    "flash_clock_mhz": 80.0,
+    "flash_mode": "QIO",
+    "psram_mb": 8,
+    "psram_mode": "OPI PSRAM",
+    "compiler_optimization": "-O3",
+    "core": "arduino-esp32 3.3.10",
+    "runtime": "TensorFlowLite_ESP32 1.0.0",
+    "partition_scheme": "partitions.csv"
+  },
+  "model": {
+    "name": "yolo26n_agropest12_192_int8_mixed.tflite",
+    "quantization": "Per-Channel W8A8 (FP32 I/O)",
+    "attention_unfolding": "5-op Conv1x1 (<=4D)",
+    "model_bytes": 2776816,
+    "model_cached_in_psram": true,
+    "input_shape": [1, 192, 192, 3],
+    "input_dtype": "FLOAT32",
+    "input_bytes": 442368,
+    "output_shape": [1, 16, 756],
+    "output_dtype": "FLOAT32",
+    "op_count": 463,
+    "unique_ops": 17,
+    "sum_ops": 0,
+    "int16_tensors": 0
+  },
+  "memory": {
+    "arena_region": "OPI PSRAM",
+    "arena_allocated_bytes": 786432,
+    "arena_fallback_bytes": 1572864,
+    "arena_used_bytes": 667960,
+    "sram_free_boot_bytes": 324108,
+    "sram_largest_block_boot_bytes": 262132,
+    "sram_free_ready_bytes": 324108,
+    "sram_largest_block_ready_bytes": 262132,
+    "psram_free_boot_bytes": 8384788,
+    "psram_largest_block_boot_bytes": 8257524,
+    "psram_free_ready_bytes": 4821508,
+    "psram_largest_block_ready_bytes": 4718580
+  },
+  "post_processing": {
+    "conf_threshold": 0.30,
+    "nms_iou_threshold": 0.55
+  },
+  "esp32_batch_benchmark": {
+    "samples_evaluated": 4,
+    "total_detections": 5,
+    "warmup_ms": 87326.69,
+    "average_inference_ms": 87305.05,
+    "effective_fps": 0.011,
+    "samples": [
+      {
+        "index": 1,
+        "file": "ants-112-_jpg.rf.b8d6b9acf9fa1edfb438381cbae99199.jpg",
+        "label_in_header": "Ants",
+        "latency_ms": 87326.69,
+        "detections": [
+          {
+            "class": "Ants",
+            "confidence": 0.3789,
+            "box_xyxy_px": [76.9, 62.2, 140.2, 136.8]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "file": "Weevil-297-_jpg.rf.220d954dee5c960bee83e7a633ec8b30.jpg",
+        "label_in_header": "Bees",
+        "latency_ms": 87315.21,
+        "detections": [
+          {
+            "class": "Weevils",
+            "confidence": 0.8477,
+            "box_xyxy_px": [12.4, 2.3, 186.6, 160.5]
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "file": "beetle-105-_jpg.rf.c32afee834200fcc27ecace09de89856.jpg",
+        "label_in_header": "Beetles",
+        "latency_ms": 87324.23,
+        "detections": [
+          {
+            "class": "Beetles",
+            "confidence": 0.3789,
+            "box_xyxy_px": [73.5, 44.1, 116.5, 114.2]
+          },
+          {
+            "class": "Grasshoppers",
+            "confidence": 0.3242,
+            "box_xyxy_px": [70.1, 44.1, 115.3, 114.2]
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "file": "earthworms-12-_jpg.rf.201a455cbf5a552ab8f301e25407d2e8.jpg",
+        "label_in_header": "Earthworms",
+        "latency_ms": 87254.07,
+        "detections": [
+          {
+            "class": "Earthworms",
+            "confidence": 0.6211,
+            "box_xyxy_px": [49.7, 22.6, 162.8, 171.9]
+          }
+        ]
+      }
+    ]
+  },
+  "desktop_test_set_reference": {
+    "test_images": 543,
+    "gt_boxes": 686,
+    "precision": 0.7687,
+    "recall": 0.6297,
+    "f1_score": 0.6923,
+    "f1_retention_vs_fp32": 0.9900,
+    "cosine_similarity_vs_fp32": 0.9992,
+    "box_mae_px": 2.5804
+  }
+}

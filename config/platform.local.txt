@@ -1,0 +1,11 @@
+# Arduino ESP32 compiler optimization overrides for ESP32-S3 TFLM builds.
+# Overrides the default -Os optimization level in platform.txt with -O3 for
+# faster TensorFlow Lite Micro inference.
+#
+# Install into your Arduino ESP32 hardware core directory:
+#   %LOCALAPPDATA%\Arduino15\packages\esp32\hardware\esp32\<version>\platform.local.txt
+# Or run config\copy_platform_flags.ps1 from PowerShell.
+# Perform a clean rebuild in Arduino IDE after installing or updating this file.
+
+compiler.optimization_flags=-O3
+compiler.optimization_flags.release=-O3

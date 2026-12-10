@@ -1,0 +1,73 @@
+{
+    "model_name": "YOLO26n-AgroPest12-192-INT8-Mixed",
+    "quantization_strategy": "Attempt A: flatbuffer_direct Per-Channel W8A8 (<=4D 5-Op Conv1x1 Attention Unfold) [W8A8 FP32 I/O]",
+    "calibration_strategy": "Class-Balanced 200-Sample (Oversampled Hard-Hit Minority Classes)",
+    "oversampled_classes": [
+        "Beetles",
+        "Caterpillars",
+        "Earthworms",
+        "Grasshoppers",
+        "Slugs"
+    ],
+    "input_resolution": [
+        192,
+        192,
+        3
+    ],
+    "letterbox_pad_value": 114,
+    "calibrated_conf_thresh": 0.3,
+    "calibrated_nms_iou_thresh": 0.55,
+    "eval_iou_thresh": 0.5,
+    "artifacts": {
+        "fp32_onnx_path": "e:\\Programming\\CSE406_Project\\output_files\\yolo26n\\yolo26n_agropest12_192_fp32.onnx",
+        "fp32_size_kb": 9459.05,
+        "mixed_tflite_path": "e:\\Programming\\CSE406_Project\\output_files\\yolo26n_int8_esp32\\yolo26n_agropest12_192_int8_mixed.tflite",
+        "mixed_size_kb": 2711.73,
+        "compression_ratio": 3.49,
+        "int8_tensor_count": 612,
+        "fp32_tensor_count": 4
+    },
+    "quantization_parameters": {
+        "input_dtype": "float32",
+        "input_scale": 0.0,
+        "input_zero_point": 0,
+        "output_dtype": "float32"
+    },
+    "test_metrics": {
+        "fp32_precision": 0.7772,
+        "fp32_recall": 0.6356,
+        "fp32_f1_score": 0.6993,
+        "mixed_precision": 0.7687,
+        "mixed_recall": 0.6297,
+        "mixed_f1_score": 0.6923,
+        "f1_retention_pct": 99.0,
+        "output_cosine_similarity": 0.9992,
+        "box_coord_mae_px": 2.5804,
+        "cls_score_mae": 0.00017
+    },
+    "esp32_s3_hardware_audit": {
+        "target_board": "ESP32-S3-WROOM-1 (N16R8)",
+        "total_ops": 463,
+        "unique_tflm_ops": [
+            "ADD",
+            "CONCATENATION",
+            "CONV_2D",
+            "DEPTHWISE_CONV_2D",
+            "DEQUANTIZE",
+            "LOGISTIC",
+            "MAX_POOL_2D",
+            "MUL",
+            "PAD",
+            "QUANTIZE",
+            "RESHAPE",
+            "RESIZE_NEAREST_NEIGHBOR",
+            "SLICE",
+            "SOFTMAX",
+            "SPLIT",
+            "SUB",
+            "TRANSPOSE"
+        ],
+        "peak_ping_pong_kb": 432.0,
+        "recommended_tensor_arena_kb": 496
+    }
+}
